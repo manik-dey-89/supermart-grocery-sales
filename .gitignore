@@ -1,0 +1,23 @@
+# Temporary Excel lock files
+~$*.xlsx
+~$*.xls
+
+# macOS metadata
+.DS_Store
+
+# Windows thumbnail cache
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Python / Jupyter (if any analysis scripts are added later)
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Node / npm (if any web components are added later)
+node_modules/
